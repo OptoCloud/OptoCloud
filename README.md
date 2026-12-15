@@ -2,15 +2,17 @@
 
 I'm **OptoCloud**
 
-**Self-Taught software developer from Norway with 7+ years of experience in the industry across full-stack development, embedded systems, and robotics.**
+**Self-Taught software developer from Norway with 8+ years of professional experience in the industry across full-stack development, embedded systems, and robotics.**
 
 💼 Full-Stack developer at [Bouvet](https://bouvet.no/)
 
 🚀 Been working as a software developer ever since I finished grade school, started my career at [Maritime Robotics](https://www.maritimerobotics.com/) developing semi-autonomous aerial drones, and mastering the fundamentals of C++ and Qt there. In my freetime I have been in the modding community tinkering with and creating mods for Unity games and getting introduced to C# through that experience, this later came in handy when I started working for [Bouvet](https://bouvet.no/) where I have mastered Full-Stack development with ASP.NET and React.
 
+🤖 With the new age of AI I've had to pivot and I am now prompting more than I'm coding, manual code reviews still take place but I'm still looking for a project which is small scale enough that I can come to enjoy developing by hand again.
+
 🛠️ In my free time I work on a lot of personal projects including Web Dev, Game Modding, Reverse Engineering Applications and Protocols, 3D/CAD Design, PCB Design, and more. You can find alot of my work as archived repositories, I might have gone a bit too far over the years and have tried putting some effort into cleaning up 😆
 
-🤖 Currently taking a break from AI-Assisted development tools like ChatGPT and Claude Code, these tools are great when you understand their output and can spot their shortcomings, but with enough heavy use you eventually hurt your skills and fundementals. You should watch JetBrains' video on this, they are great.
+💬 Already fluent in English and Norwegian, currently learning German, Spanish, French, and Finnish.
 
 🔥 I love learning more about Rocketry, Astronomy, Aviation, Robotics, and car stuff!
 
@@ -21,6 +23,8 @@ I'm **OptoCloud**
 My work experience can be found [on my website](https://optocloud.no/portfolio)
 
 Contact me via [Twitter](https://x.com/OptoCloud) or [LinkedIn](https://www.linkedin.com/in/optocloud)
+
+:ukraine: Slava Ukraini!
 
 ![Metrics](/github-metrics.svg)
 
