@@ -1,11 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="446.4" height="209" viewBox="0 0 446.4 209">
-<title>GitHub activity</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="301" viewBox="0 0 720 301">
+<title>GitHub activity, languages and AI disclosure</title>
 <style>
 text{font:14px Arial,sans-serif;fill:#cbd5e1}
 .strong,.number{font-weight:700;fill:#f0f6fc}.number{font-size:28px}
 .muted{fill:#a4b3c7;font-size:13px}.accent{fill:#62ddc1;font-size:13px}
 </style>
-<rect x="0.5" y="0.5" width="442.4" height="208" rx="11" fill="#0d131c" stroke="#303b49"/>
+<rect x="0.5" y="0.5" width="442" height="208" rx="11" fill="#0d131c" stroke="#303b49"/>
+<rect x="449.5" y="0.5" width="270" height="208" rx="11" fill="#0d131c" stroke="#303b49"/>
+<rect x="0.5" y="215.5" width="719" height="85" rx="11" fill="#0d131c" stroke="#303b49"/>
 <text x="22" y="30" class="strong" text-anchor="start">GitHub · past year</text>
 <text x="422" y="30" class="accent" text-anchor="end">Includes private activity</text>
 <text x="22" y="69" class="number" text-anchor="start">1,937</text>
@@ -46,4 +48,43 @@ text{font:14px Arial,sans-serif;fill:#cbd5e1}
 </g></svg>
 <text x="22" y="191" class="muted" text-anchor="start">Contributions · last 26 weeks</text>
 <text x="422" y="191" class="accent" text-anchor="end">Peak 513 / week</text>
+<text x="466" y="30" class="strong" text-anchor="start">Top languages</text>
+<text x="466" y="55" class="" text-anchor="start">C#</text>
+<rect x="552" y="46" width="112" height="7" rx="3" fill="#242e3c"/>
+<rect x="552" y="46" width="112.0" height="7" rx="3" fill="#b698ff"/>
+<text x="697" y="55" class="strong" text-anchor="end">5</text>
+<text x="466" y="76" class="" text-anchor="start">C++</text>
+<rect x="552" y="67" width="112" height="7" rx="3" fill="#242e3c"/>
+<rect x="552" y="67" width="67.2" height="7" rx="3" fill="#68aaff"/>
+<text x="697" y="76" class="strong" text-anchor="end">3</text>
+<text x="466" y="97" class="" text-anchor="start">Python</text>
+<rect x="552" y="88" width="112" height="7" rx="3" fill="#242e3c"/>
+<rect x="552" y="88" width="67.2" height="7" rx="3" fill="#4ddac5"/>
+<text x="697" y="97" class="strong" text-anchor="end">3</text>
+<text x="466" y="118" class="" text-anchor="start">Go</text>
+<rect x="552" y="109" width="112" height="7" rx="3" fill="#242e3c"/>
+<rect x="552" y="109" width="44.8" height="7" rx="3" fill="#f7ca69"/>
+<text x="697" y="118" class="strong" text-anchor="end">2</text>
+<text x="466" y="139" class="" text-anchor="start">Rust</text>
+<rect x="552" y="130" width="112" height="7" rx="3" fill="#242e3c"/>
+<rect x="552" y="130" width="44.8" height="7" rx="3" fill="#ef91bb"/>
+<text x="697" y="139" class="strong" text-anchor="end">2</text>
+<text x="466" y="160" class="" text-anchor="start">TypeScript</text>
+<rect x="552" y="151" width="112" height="7" rx="3" fill="#242e3c"/>
+<rect x="552" y="151" width="22.4" height="7" rx="3" fill="#8493a6"/>
+<text x="697" y="160" class="strong" text-anchor="end">1</text>
+<text x="466" y="191" class="muted" text-anchor="start">Excludes archives and forks</text>
+<g transform="translate(0 6)">
+<text x="22" y="233" class="strong" text-anchor="start">AI disclosure · 34 public repos</text>
+<text x="698" y="233" class="muted" text-anchor="end">Includes 17 archived · excludes 2 forks</text>
+<rect x="22.0" y="247" width="375.8" height="7" rx="2" fill="#4ddac5"/>
+<circle cx="27.0" cy="273" r="4" fill="#4ddac5"/>
+<text x="37" y="278" class="muted" text-anchor="start">no-ai 19</text>
+<rect x="399.8" y="247" width="77.5" height="7" rx="2" fill="#68aaff"/>
+<circle cx="252.3" cy="273" r="4" fill="#68aaff"/>
+<text x="262" y="278" class="muted" text-anchor="start">ai-assisted 4</text>
+<rect x="479.3" y="247" width="216.7" height="7" rx="2" fill="#b698ff"/>
+<circle cx="477.7" cy="273" r="4" fill="#b698ff"/>
+<text x="488" y="278" class="muted" text-anchor="start">vibecoded 11</text>
+</g>
 </svg>

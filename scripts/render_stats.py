@@ -284,19 +284,24 @@ def render():
     lines.extend([
         label(22, 191, "Contributions · last 26 weeks", "muted"),
         label(422, 191, f"Peak {max(recent.values()):,} / week", "accent", "end"),
-    ])
-    write_panel("activity", "GitHub activity", (0, 0, 446.4, 209), lines, right=3)
-    write_panel("languages", "Top languages", (446.4, 0, 273.6, 209), [
         label(466, 30, "Top languages", "strong"),
         *language_chart(languages),
         label(466, 191, "Excludes archives and forks", "muted"),
-    ], left=3)
-    write_panel("disclosure", "AI disclosure", (0, 209, 720, 86), [
+    ])
+    # Keep the grid inside one image so GitHub cannot wrap its columns.
+    write_panel("github", "GitHub activity, languages and AI disclosure", (0, 0, 720, 301), [
+        background(0, 0, 443, 209),
+        background(449, 0, 271, 209),
+        background(0, 215, 720, 86),
+        *lines,
+        '<g transform="translate(0 6)">',
         label(22, 233, f'AI disclosure · {sum(topics.values())} public repos', "strong"),
         label(698, 233, f'Includes {stats["Archived"]} archived · excludes {stats["Forks"]} forks', "muted", "end"),
         *topic_chart(topics),
+        '</g>',
     ])
     write_panel("skydiving", "Skydiving logbook", (0, 295, 720, 83), [
+        background(0, 295, 720, 83),
         '<desc>Skydiving by Juan Pablo Bravo, Noun Project, https://thenounproject.com/icon/skydiving-26955/ — adapted with Twin Otter and rig detail.</desc>',
         '<g transform="translate(17 310) scale(.51)" fill="#62ddc1">',
         '<g transform="translate(39 22.5) rotate(-20)">',
@@ -318,8 +323,12 @@ def render():
     ])
 
 
-def write_panel(name, title, bounds, content, *, left=0, right=0):
-    # Shared 720-unit coordinates keep the rows aligned at 62% / 38% widths.
+def background(x, y, width, height):
+    return (f'<rect x="{x+.5}" y="{y+.5}" width="{width-1}" height="{height-1}" '
+            'rx="11" fill="#0d131c" stroke="#303b49"/>')
+
+
+def write_panel(name, title, bounds, content):
     x, y, width, height = bounds
     svg = [
         f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" '
@@ -330,8 +339,6 @@ def write_panel(name, title, bounds, content, *, left=0, right=0):
         '.strong,.number{font-weight:700;fill:#f0f6fc}.number{font-size:28px}',
         '.muted{fill:#a4b3c7;font-size:13px}.accent{fill:#62ddc1;font-size:13px}',
         '</style>',
-        f'<rect x="{x+left+.5}" y="{y+.5}" width="{width-left-right-1}" height="{height-1}" '
-        'rx="11" fill="#0d131c" stroke="#303b49"/>',
         *content,
         '</svg>', '',
     ]

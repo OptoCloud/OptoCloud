@@ -3,8 +3,7 @@
 I'm a self-taught developer from Norway. I build full-stack applications at [Bouvet](https://bouvet.no/) and tinker with embedded systems and robotics.
 
 <p>
-  <a href="https://github.com/OptoCloud?tab=repositories" title="Browse my repositories"><img src="./assets/activity.svg" width="62%" alt="GitHub activity over the past year"></a><a href="https://github.com/OptoCloud?tab=repositories" title="Browse my repositories"><img src="./assets/languages.svg" width="38%" alt="Top languages by repository"></a><br>
-  <a href="https://github.com/OptoCloud?tab=repositories" title="Browse my repositories"><img src="./assets/disclosure.svg" width="100%" alt="AI disclosure by repository topic"></a><br>
+  <a href="https://github.com/OptoCloud?tab=repositories" title="Browse my repositories"><img src="./assets/github.svg" width="100%" alt="GitHub activity, top languages and AI disclosure"></a>
   <a href="https://optocloud.no/skydiving" title="Open my jump log"><img src="./assets/skydiving.svg" width="100%" alt="Skydiving license, jumps, freefall time and recent exits"></a>
 </p>
 
