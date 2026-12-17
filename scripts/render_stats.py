@@ -126,13 +126,12 @@ def repository_stats(repos):
         "Archived": len(originals) - len(current),
         "Unarchived": len(current),
     }
-    languages = Counter(r["language"] for r in current if r["language"])
     topics = Counter(authorship(r["topics"]) for r in current)
     archived = Counter(
         overrides.get(r["node_id"]) or overrides.get(r["name"]) or authorship(r["topics"])
         for r in originals if r["archived"]
     )
-    return stats, languages, topics, archived
+    return stats, topics, archived
 
 
 def github():
@@ -146,12 +145,15 @@ def github():
             break
     if len(repos) != user["public_repos"]:
         raise ValueError("Incomplete repository list")
-    stats, languages, topics, archived = repository_stats(repos)
-    return stats, languages, topics, archived
+    return repository_stats(repos)
 
 
 def refresh():
-    stats, languages, topics, archived = github()
+    from count_lines import count_lines
+
+    stats, topics, archived = github()
+    config = json.loads((ROOT / "repository-labels.json").read_text(encoding="utf-8"))
+    languages = count_lines({entry["id"] for entry in config["excluded"]})
     totals, weeks = activity()
     stats.update(totals)
     jumps, recent = skydiving()
@@ -192,12 +194,12 @@ def language_chart(counts):
     lines = []
     for i, (name, count) in enumerate(groups):
         y = 55 + 21*i
-        width = 112 * count / groups[0][1]
+        width = 78 * count / groups[0][1]
         lines.extend([
             label(466, y, name),
-            f'<rect x="552" y="{y-9}" width="112" height="7" rx="3" fill="#242e3c"/>',
+            f'<rect x="552" y="{y-9}" width="78" height="7" rx="3" fill="#242e3c"/>',
             f'<rect x="552" y="{y-9}" width="{width:.1f}" height="7" rx="3" fill="{colors[i]}"/>',
-            label(697, y, count, "strong", "end"),
+            label(697, y, f"{count:,}", "strong", "end"),
         ])
     return lines
 
@@ -285,16 +287,19 @@ def render():
         label(22, 191, "Contributions · last 26 weeks", "muted"),
         label(422, 191, f"Peak {max(recent.values()):,} / week", "accent", "end"),
         label(466, 30, "Top languages", "strong"),
+        label(698, 30, "Lines of code", "muted", "end"),
         *language_chart(languages),
-        label(466, 191, "Excludes archives and forks", "muted"),
+        label(466, 191, "Private + archived repos included", "muted"),
     ])
     # Keep the grid inside one image so GitHub cannot wrap its columns.
-    write_panel("github", "GitHub activity, languages and AI disclosure", (0, 0, 720, 301), [
+    # Transparent margins separate the linked images above and below this grid.
+    gap = 4.2  # 70% of the original 6 units at the SVG design width
+    write_panel("github", "GitHub activity, languages and AI disclosure", (0, -gap, 720, 295 + 3 * gap), [
         background(0, 0, 443, 209),
-        background(449, 0, 271, 209),
-        background(0, 215, 720, 86),
+        background(443 + gap, 0, 277 - gap, 209),
+        background(0, 209 + gap, 720, 86),
         *lines,
-        '<g transform="translate(0 6)">',
+        f'<g transform="translate(0 {gap})">',
         label(22, 233, f'AI disclosure · {sum(topics.values())} public repos', "strong"),
         label(698, 233, f'Includes {stats["Archived"]} archived · excludes {stats["Forks"]} forks', "muted", "end"),
         *topic_chart(topics),

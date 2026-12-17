@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [repository-labels.json, scripts/render_stats.py, .github/workflows/metrics.yml]
+    paths: [repository-labels.json, scripts/*.py, .github/workflows/metrics.yml]
 
 permissions:
   contents: write
@@ -15,6 +15,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Install source line counter
+        run: |
+          go install github.com/boyter/scc/v3@v3.7.0
+          echo "$(go env GOPATH)/bin" >> "$GITHUB_PATH"
       - run: python3 scripts/render_stats.py
         env:
           GH_TOKEN: ${{ secrets.METRICS_TOKEN }}
