@@ -113,12 +113,17 @@ def authorship(topics):
     return matches[0] if matches else "Unspecified"
 
 
-def repository_stats(repos):
+def repository_labels():
     config = json.loads((ROOT / "repository-labels.json").read_text(encoding="utf-8"))
     excluded = {entry["id"] for entry in config["excluded"]}
-    repos = [r for r in repos if r["node_id"] not in excluded]
-    # GitHub topics on archived repos stay untouched. Only count public API results.
+    # Archived repositories use local labels because their topics are read-only.
     overrides = {r.get("id", r.get("name")): r["topic"] for r in config["archived"]}
+    return excluded, overrides
+
+
+def repository_stats(repos):
+    excluded, overrides = repository_labels()
+    repos = [r for r in repos if r["node_id"] not in excluded]
     originals = [r for r in repos if not r["fork"]]
     current = [r for r in originals if not r["archived"]]
     stats = {
@@ -152,8 +157,7 @@ def refresh():
     from count_lines import count_lines
 
     stats, topics, archived = github()
-    config = json.loads((ROOT / "repository-labels.json").read_text(encoding="utf-8"))
-    languages = count_lines({entry["id"] for entry in config["excluded"]})
+    languages = count_lines(*repository_labels())
     totals, weeks = activity()
     stats.update(totals)
     jumps, recent = skydiving()
@@ -289,7 +293,7 @@ def render():
         label(466, 30, "Top languages", "strong"),
         label(698, 30, "Lines of code", "muted", "end"),
         *language_chart(languages),
-        label(466, 191, "Private + archived repos included", "muted"),
+        label(466, 191, "Excludes vibecoded repos", "muted"),
     ])
     # Keep the grid inside one image so GitHub cannot wrap its columns.
     # Transparent margins separate the linked images above and below this grid.

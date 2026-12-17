@@ -49,12 +49,21 @@ def collect(repo, root):
                     pass
 
 
-def count_lines(excluded):
+def include_language_repo(repo, excluded, overrides):
+    if repo["owner"]["login"].lower() != "optocloud" or repo["fork"] or repo["node_id"] in excluded:
+        return False
+    if repo["archived"]:
+        override = overrides.get(repo["node_id"]) or overrides.get(repo["name"])
+        if override:
+            return override != "vibecoded"
+    return "vibecoded" not in repo["topics"]
+
+
+def count_lines(excluded, overrides):
     pages = json.loads(subprocess.check_output([
         "gh", "api", "--paginate", "--slurp", "user/repos?affiliation=owner&per_page=100",
     ]))
-    repos = [r for page in pages for r in page if r["owner"]["login"].lower() == "optocloud"
-             and not r["fork"] and r["node_id"] not in excluded]
+    repos = [r for page in pages for r in page if include_language_repo(r, excluded, overrides)]
     if not any(r["private"] for r in repos):
         raise RuntimeError("No private repositories visible. Check METRICS_TOKEN.")
     with tempfile.TemporaryDirectory() as directory:

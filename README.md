@@ -18,17 +18,12 @@
 
 🏕️ Outside of code I try to touch grass on a regular, as a developer I believe this is healthy and absolutely necessary for both our mental and physical health, go for a regular walk or run, try to find a sport you enjoy, and try to put your phone down. It helps immensely ❤️
 
-🪂 Skydiving on a regular, check out my license and jump stats [here](https://optocloud.no/skydiving)
+[Portfolio](https://optocloud.no/portfolio) · [LinkedIn](https://www.linkedin.com/in/optocloud) · [Twitter](https://x.com/OptoCloud)
 
-My work experience can be found [on my website](https://optocloud.no/portfolio)
-
-Contact me via [Twitter](https://x.com/OptoCloud) or [LinkedIn](https://www.linkedin.com/in/optocloud)
-
-### Languages and tools
+### Tools
 
 <p>
-  <img width="332" src="https://skillicons.dev/icons?i=cs,ts,cpp,py,go,powershell,dotnet,svelte" alt="C#, TypeScript, C++, Python, Go, PowerShell, .NET and Svelte">
-  <img width="332" src="https://skillicons.dev/icons?i=qt,postgres,redis,rider,vscode,postman,unity,blender" alt="Qt, PostgreSQL, Redis, Rider, VS Code, Postman, Unity and Blender">
+  <img width="420" src="https://skillicons.dev/icons?i=dotnet,svelte,qt,postgres,redis,rider,vscode,postman,unity,blender" alt=".NET, Svelte, Qt, PostgreSQL, Redis, Rider, VS Code, Postman, Unity and Blender">
 </p>
 
 <img src="./assets/ukraine.svg" width="100%" alt="Слава Україні! · Slava Ukraini!">
