@@ -1,19 +1,28 @@
-name: Metrics
+name: Render profile stats
 on:
-  # Schedule daily updates
-  schedule: [{cron: "0 0 * * *"}]
-  # (optional) Run workflow manually
+  schedule:
+    - cron: "23 5 * * *"
   workflow_dispatch:
-  # (optional) Run workflow when pushing on master/main
-  push: {branches: ["master", "main"]}
+  push:
+    branches: [main]
+    paths: [repository-labels.json, scripts/render_stats.py, .github/workflows/metrics.yml]
+
+permissions:
+  contents: write
+
 jobs:
-  github-metrics:
+  refresh:
     runs-on: ubuntu-latest
-    environment: 
-      name: production
-    permissions:
-      contents: write
     steps:
-      - uses: lowlighter/metrics@366f8b9dfe3a59656c67d5dcad9950f59c9bc96d
-        with:
-          token: ${{ secrets.METRICS_TOKEN }}
+      - uses: actions/checkout@v4
+      - run: python3 scripts/render_stats.py
+        env:
+          GH_TOKEN: ${{ secrets.METRICS_TOKEN }}
+      - name: Commit changed stats
+        run: |
+          if git diff --quiet -- stats.csv assets/*.svg; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add stats.csv assets/*.svg
+          git commit -m "Refresh profile stats"
+          git push

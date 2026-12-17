@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="446.4" height="209" viewBox="0 0 446.4 209">
+<title>GitHub activity</title>
+<style>
+text{font:14px Arial,sans-serif;fill:#cbd5e1}
+.strong,.number{font-weight:700;fill:#f0f6fc}.number{font-size:28px}
+.muted{fill:#a4b3c7;font-size:13px}.accent{fill:#62ddc1;font-size:13px}
+</style>
+<rect x="0.5" y="0.5" width="442.4" height="208" rx="11" fill="#0d131c" stroke="#303b49"/>
+<text x="22" y="30" class="strong" text-anchor="start">GitHub · past year</text>
+<text x="422" y="30" class="accent" text-anchor="end">Includes private activity</text>
+<text x="22" y="69" class="number" text-anchor="start">1,936</text>
+<text x="22" y="90" class="muted" text-anchor="start">Contributions</text>
+<text x="177" y="69" class="number" text-anchor="start">1,087</text>
+<text x="177" y="90" class="muted" text-anchor="start">Commits</text>
+<text x="308" y="69" class="number" text-anchor="start">18</text>
+<text x="308" y="90" class="muted" text-anchor="start">Pull requests</text>
+<path d="M22 168H422" stroke="#344452"/>
+<svg x="22" y="113" width="400" height="54" viewBox="845472 0 208 512" preserveAspectRatio="none">
+<g transform="translate(0 512) scale(1 -1)" fill="#47c5aa">
+<rect x="845472" width="6" height="0" rx="1"><title>2026-06-21 · 0</title></rect>
+<rect x="845480" width="6" height="34" rx="1"><title>2026-06-28 · 34</title></rect>
+<rect x="845488" width="6" height="0" rx="1"><title>2026-07-05 · 0</title></rect>
+<rect x="845496" width="6" height="0" rx="1"><title>2026-07-12 · 0</title></rect>
+<rect x="845504" width="6" height="97" rx="1"><title>2026-07-19 · 97</title></rect>
+<rect x="845512" width="6" height="59" rx="1"><title>2026-07-26 · 59</title></rect>
+<rect x="845520" width="6" height="14" rx="1"><title>2026-08-02 · 14</title></rect>
+<rect x="845528" width="6" height="8" rx="1"><title>2026-08-09 · 8</title></rect>
+<rect x="845536" width="6" height="2" rx="1"><title>2026-08-16 · 2</title></rect>
+<rect x="845544" width="6" height="2" rx="1"><title>2026-08-23 · 2</title></rect>
+<rect x="845552" width="6" height="6" rx="1"><title>2026-08-30 · 6</title></rect>
+<rect x="845560" width="6" height="5" rx="1"><title>2026-09-06 · 5</title></rect>
+<rect x="845568" width="6" height="86" rx="1"><title>2026-09-13 · 86</title></rect>
+<rect x="845576" width="6" height="101" rx="1"><title>2026-09-20 · 101</title></rect>
+<rect x="845584" width="6" height="67" rx="1"><title>2026-09-27 · 67</title></rect>
+<rect x="845592" width="6" height="26" rx="1"><title>2026-10-04 · 26</title></rect>
+<rect x="845600" width="6" height="191" rx="1"><title>2026-10-11 · 191</title></rect>
+<rect x="845608" width="6" height="280" rx="1"><title>2026-10-18 · 280</title></rect>
+<rect x="845616" width="6" height="4" rx="1"><title>2026-10-25 · 4</title></rect>
+<rect x="845624" width="6" height="27" rx="1"><title>2026-11-01 · 27</title></rect>
+<rect x="845632" width="6" height="62" rx="1"><title>2026-11-08 · 62</title></rect>
+<rect x="845640" width="6" height="117" rx="1"><title>2026-11-15 · 117</title></rect>
+<rect x="845648" width="6" height="95" rx="1"><title>2026-11-22 · 95</title></rect>
+<rect x="845656" width="6" height="29" rx="1"><title>2026-11-29 · 29</title></rect>
+<rect x="845664" width="6" height="95" rx="1"><title>2026-12-06 · 95</title></rect>
+<rect x="845672" width="6" height="512" rx="1"><title>2026-12-13 · 512</title></rect>
+</g></svg>
+<text x="22" y="191" class="muted" text-anchor="start">Contributions · last 26 weeks</text>
+<text x="422" y="191" class="accent" text-anchor="end">Peak 512 / week</text>
+</svg>

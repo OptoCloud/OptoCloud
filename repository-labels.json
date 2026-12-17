@@ -1,0 +1,98 @@
+{
+  "archived": [
+    {
+      "name": "chrome-askew",
+      "topic": "no-ai"
+    },
+    {
+      "name": "CppEmailTools",
+      "topic": "no-ai"
+    },
+    {
+      "name": "CS-GO-Flashbang-Enhancer",
+      "topic": "no-ai"
+    },
+    {
+      "name": "fagprove-v1",
+      "topic": "no-ai"
+    },
+    {
+      "name": "fagprove-v2",
+      "topic": "no-ai"
+    },
+    {
+      "name": "Fast-FizzBuzz",
+      "topic": "no-ai"
+    },
+    {
+      "name": "FunnyFAAThing",
+      "topic": "no-ai"
+    },
+    {
+      "name": "h5ai-dl",
+      "topic": "no-ai"
+    },
+    {
+      "name": "owop-renderer",
+      "topic": "no-ai"
+    },
+    {
+      "name": "QuickStringReplace",
+      "topic": "no-ai"
+    },
+    {
+      "name": "UnityClassNameHasher",
+      "topic": "no-ai"
+    },
+    {
+      "name": "VRC-FiddlerProxy",
+      "topic": "no-ai"
+    },
+    {
+      "name": "VRC-OSC-ParticlePrinter",
+      "topic": "no-ai"
+    },
+    {
+      "name": "VRC-PhotonDocs",
+      "topic": "no-ai"
+    },
+    {
+      "name": "VRC-PhotonDocs-Sensitive",
+      "topic": "no-ai"
+    },
+    {
+      "id": "MDEwOlJlcG9zaXRvcnk0MDcyMDI5OTE=",
+      "topic": "no-ai"
+    },
+    {
+      "id": "MDEwOlJlcG9zaXRvcnk0MDYxNTY0MTU=",
+      "topic": "no-ai"
+    },
+    {
+      "id": "R_kgDOPdjDsg",
+      "topic": "vibecoded"
+    },
+    {
+      "id": "R_kgDOJkwJyg",
+      "topic": "no-ai"
+    },
+    {
+      "id": "R_kgDOGlidMw",
+      "topic": "no-ai"
+    },
+    {
+      "id": "R_kgDOGhYvvA",
+      "topic": "no-ai"
+    },
+    {
+      "id": "R_kgDOHRiALA",
+      "topic": "no-ai"
+    }
+  ],
+  "excluded": [
+    {
+      "id": "R_kgDORFFV8g",
+      "reason": "automated"
+    }
+  ]
+}

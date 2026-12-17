@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="273.6" height="209" viewBox="446.4 0 273.6 209">
+<title>Top languages</title>
+<style>
+text{font:14px Arial,sans-serif;fill:#cbd5e1}
+.strong,.number{font-weight:700;fill:#f0f6fc}.number{font-size:28px}
+.muted{fill:#a4b3c7;font-size:13px}.accent{fill:#62ddc1;font-size:13px}
+</style>
+<rect x="449.9" y="0.5" width="269.6" height="208" rx="11" fill="#0d131c" stroke="#303b49"/>
+<text x="466" y="30" class="strong" text-anchor="start">Top languages</text>
+<text x="466" y="55" class="" text-anchor="start">C#</text>
+<rect x="552" y="46" width="112" height="7" rx="3" fill="#242e3c"/>
+<rect x="552" y="46" width="112.0" height="7" rx="3" fill="#b698ff"/>
+<text x="697" y="55" class="strong" text-anchor="end">5</text>
+<text x="466" y="76" class="" text-anchor="start">C++</text>
+<rect x="552" y="67" width="112" height="7" rx="3" fill="#242e3c"/>
+<rect x="552" y="67" width="67.2" height="7" rx="3" fill="#68aaff"/>
+<text x="697" y="76" class="strong" text-anchor="end">3</text>
+<text x="466" y="97" class="" text-anchor="start">Go</text>
+<rect x="552" y="88" width="112" height="7" rx="3" fill="#242e3c"/>
+<rect x="552" y="88" width="44.8" height="7" rx="3" fill="#4ddac5"/>
+<text x="697" y="97" class="strong" text-anchor="end">2</text>
+<text x="466" y="118" class="" text-anchor="start">Python</text>
+<rect x="552" y="109" width="112" height="7" rx="3" fill="#242e3c"/>
+<rect x="552" y="109" width="44.8" height="7" rx="3" fill="#f7ca69"/>
+<text x="697" y="118" class="strong" text-anchor="end">2</text>
+<text x="466" y="139" class="" text-anchor="start">Rust</text>
+<rect x="552" y="130" width="112" height="7" rx="3" fill="#242e3c"/>
+<rect x="552" y="130" width="44.8" height="7" rx="3" fill="#ef91bb"/>
+<text x="697" y="139" class="strong" text-anchor="end">2</text>
+<text x="466" y="160" class="" text-anchor="start">TypeScript</text>
+<rect x="552" y="151" width="112" height="7" rx="3" fill="#242e3c"/>
+<rect x="552" y="151" width="22.4" height="7" rx="3" fill="#8493a6"/>
+<text x="697" y="160" class="strong" text-anchor="end">1</text>
+<text x="466" y="191" class="muted" text-anchor="start">Excludes archives and forks</text>
+</svg>

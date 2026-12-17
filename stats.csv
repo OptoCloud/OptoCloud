@@ -1,0 +1,94 @@
+source,metric,value
+github,Archived,17
+github,Commits,1087
+github,Contributions,1936
+github,Forks,2
+github,Pull requests,18
+github,Restricted,815
+github,Unarchived,17
+weekly,2025-12-14,0
+weekly,2025-12-21,0
+weekly,2025-12-28,0
+weekly,2026-01-04,0
+weekly,2026-01-11,10
+weekly,2026-01-18,0
+weekly,2026-01-25,1
+weekly,2026-02-01,0
+weekly,2026-02-08,0
+weekly,2026-02-15,0
+weekly,2026-02-22,1
+weekly,2026-03-01,1
+weekly,2026-03-08,0
+weekly,2026-03-15,0
+weekly,2026-03-22,0
+weekly,2026-03-29,0
+weekly,2026-04-05,1
+weekly,2026-04-12,0
+weekly,2026-04-19,0
+weekly,2026-04-26,0
+weekly,2026-05-03,0
+weekly,2026-05-10,2
+weekly,2026-05-17,1
+weekly,2026-05-24,0
+weekly,2026-05-31,0
+weekly,2026-06-07,0
+weekly,2026-06-14,0
+weekly,2026-06-21,0
+weekly,2026-06-28,34
+weekly,2026-07-05,0
+weekly,2026-07-12,0
+weekly,2026-07-19,97
+weekly,2026-07-26,59
+weekly,2026-08-02,14
+weekly,2026-08-09,8
+weekly,2026-08-16,2
+weekly,2026-08-23,2
+weekly,2026-08-30,6
+weekly,2026-09-06,5
+weekly,2026-09-13,86
+weekly,2026-09-20,101
+weekly,2026-09-27,67
+weekly,2026-10-04,26
+weekly,2026-10-11,191
+weekly,2026-10-18,280
+weekly,2026-10-25,4
+weekly,2026-11-01,27
+weekly,2026-11-08,62
+weekly,2026-11-15,117
+weekly,2026-11-22,95
+weekly,2026-11-29,29
+weekly,2026-12-06,95
+weekly,2026-12-13,512
+language,C#,5
+language,C++,3
+language,Go,2
+language,Python,2
+language,Rust,2
+language,TypeScript,1
+topic,ai-assisted,4
+topic,no-ai,2
+topic,vibecoded,11
+archived_topic,no-ai,17
+skydiving,Jumps,105
+skydiving,License,B-license
+skydiving,Total freefall,58m 42s
+jump,86,"[""TøFSK"", 12780, 3750]"
+jump,87,"[""TøFSK"", 12960, 3260]"
+jump,88,"[""GFSK"", 6410, 5710]"
+jump,89,"[""GFSK"", 5990, 5370]"
+jump,90,"[""GFSK"", 6260, 5650]"
+jump,91,"[""GFSK"", 6000, null]"
+jump,92,"[""GFSK"", 5910, 5320]"
+jump,93,"[""TøFSK"", 12510, 2780]"
+jump,94,"[""TøFSK"", 13760, 3690]"
+jump,95,"[""SFSK"", 10400, 3210]"
+jump,96,"[""TøFSK"", 12510, 3590]"
+jump,97,"[""TøFSK"", 12560, 2950]"
+jump,98,"[""TøFSK"", 12600, 2970]"
+jump,99,"[""TøFSK"", 12260, 2930]"
+jump,100,"[""TøFSK"", 12350, 3470]"
+jump,101,"[""TøFSK"", 12400, 3770]"
+jump,102,"[""TøFSK"", 12580, 3760]"
+jump,103,"[""TøFSK"", 12690, 4580]"
+jump,104,"[""TøFSK"", 12410, 3450]"
+jump,105,"[""TøFSK"", 12370, 3540]"

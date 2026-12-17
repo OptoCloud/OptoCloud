@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="83" viewBox="0 295 720 83">
+<title>Skydiving logbook</title>
+<style>
+text{font:14px Arial,sans-serif;fill:#cbd5e1}
+.strong,.number{font-weight:700;fill:#f0f6fc}.number{font-size:28px}
+.muted{fill:#a4b3c7;font-size:13px}.accent{fill:#62ddc1;font-size:13px}
+</style>
+<rect x="0.5" y="295.5" width="719" height="82" rx="11" fill="#0d131c" stroke="#303b49"/>
+<desc>Skydiving by Juan Pablo Bravo, Noun Project, https://thenounproject.com/icon/skydiving-26955/ — adapted with Twin Otter and rig detail.</desc>
+<g transform="translate(17 310) scale(.51)" fill="#62ddc1">
+<g transform="translate(39 22.5) rotate(-20)">
+<path d="M15.6 0Q15.4-1.1 10-2.45L-2-2.65Q-8-2.4-15.6-1L-21-.6L-22 0L-21 .6L-15.6 1Q-8 2.4-2 2.65L10 2.45Q15.4 1.1 15.6 0Z"/>
+<path d="M-2.3 0V-21L-1-21.8 2-22V22L-1 21.8 -2.3 21ZM-18-7.2H-15L-15.5-4V4L-15 7.2H-18Z"/>
+<path d="M-3-6.2L0-7.6H5.5L7.6-6.2 5.5-4.8H0ZM-3 6.2L0 4.8H5.5L7.6 6.2 5.5 7.6H0Z"/>
+<path d="M6.3-9.3v6.2M6.3 3.1v6.2" stroke="#62ddc1" stroke-width="1.3"/>
+</g>
+<path d="M29 40Q41 51 46 64L43 65.5Q41 53 29 40M35 38Q48 48 51.5 61L48.7 62.5Q46 50 35 38"/>
+<circle cx="75.7" cy="68" r="7.1"/>
+<path d="M9.2 79.8L12.2 75.5 27.3 85.7 36.9 82.9Q35 74.4 42.7 70L53.6 63.6 56.5 70 48 77.2 59 71.1 55.3 62.2 63.1 45.5 66.8 46.9 61.6 62.7 66.1 72.2 63.8 65.5Q69 71.4 68.8 76.1L76 81.1 90 79.8 90.8 83.8 76.4 87.3Q74.9 87.6 73.8 86.7L65.8 81.1 32.5 99.5Q30.8 100.3 29 99.5L12 90.7 14 86.6 30.6 92.8 39.3 88 30.7 90.1 14.7 84.6Z"/>
+</g>
+<text x="82" y="333" class="strong" text-anchor="start">105 jumps</text>
+<text x="82" y="353" class="accent" text-anchor="start">B-license</text>
+<text x="197" y="333" class="strong" text-anchor="start">58m 42s</text>
+<text x="197" y="353" class="muted" text-anchor="start">Total freefall</text>
+<path d="M313 310V363" stroke="#303b49"/>
+<text x="346" y="313" class="muted" text-anchor="start">Last 20 jumps</text>
+<text x="604" y="313" class="muted" text-anchor="end">Exit</text>
+<path d="M618 303v10m-4-4 4 4 4-4" fill="none" stroke="#62ddc1" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="698" y="313" class="muted" text-anchor="end">deployment</text>
+<g transform="translate(-1198 352)">
+<g transform="translate(1548 0)"><title>#86 · TøFSK</title>
+<path d="M0 -28.8V-8.4" stroke="#55ddc2" stroke-opacity=".7" stroke-width="2.6"/>
+<circle cy="-8.4" r="2" fill="#fff"/>
+<circle cy="-28.8" r="2.6" fill="#55ddc2"/></g>
+<g transform="translate(1566 0)"><title>#87 · TøFSK</title>
+<path d="M0 -29.2V-7.3" stroke="#55ddc2" stroke-opacity=".7" stroke-width="2.6"/>
+<circle cy="-7.3" r="2" fill="#fff"/>
+<circle cy="-29.2" r="2.6" fill="#55ddc2"/></g>
+<g transform="translate(1584 0)"><title>#88 · GFSK</title>
+<path d="M0 -14.4V-12.9" stroke="#c3a1ff" stroke-opacity=".7" stroke-width="2.6"/>
+<circle cy="-12.9" r="2" fill="#fff"/>
+<circle cy="-14.4" r="2.6" fill="#c3a1ff"/></g>
+<g transform="translate(1602 0)"><title>#89 · GFSK</title>
+<path d="M0 -13.5V-12.1" stroke="#c3a1ff" stroke-opacity=".7" stroke-width="2.6"/>
+<circle cy="-12.1" r="2" fill="#fff"/>
+<circle cy="-13.5" r="2.6" fill="#c3a1ff"/></g>
+<g transform="translate(1620 0)"><title>#90 · GFSK</title>
+<path d="M0 -14.1V-12.7" stroke="#c3a1ff" stroke-opacity=".7" stroke-width="2.6"/>
+<circle cy="-12.7" r="2" fill="#fff"/>
+<circle cy="-14.1" r="2.6" fill="#c3a1ff"/></g>
+<g transform="translate(1638 0)"><title>#91 · GFSK</title>
+<circle cy="-13.5" r="2.6" fill="#c3a1ff"/></g>
+<g transform="translate(1656 0)"><title>#92 · GFSK</title>
+<path d="M0 -13.3V-12.0" stroke="#c3a1ff" stroke-opacity=".7" stroke-width="2.6"/>
+<circle cy="-12.0" r="2" fill="#fff"/>
+<circle cy="-13.3" r="2.6" fill="#c3a1ff"/></g>
+<g transform="translate(1674 0)"><title>#93 · TøFSK</title>
+<path d="M0 -28.2V-6.3" stroke="#55ddc2" stroke-opacity=".7" stroke-width="2.6"/>
+<circle cy="-6.3" r="2" fill="#fff"/>
+<circle cy="-28.2" r="2.6" fill="#55ddc2"/></g>
+<g transform="translate(1692 0)"><title>#94 · TøFSK</title>
+<path d="M0 -31.0V-8.3" stroke="#55ddc2" stroke-opacity=".7" stroke-width="2.6"/>
+<circle cy="-8.3" r="2" fill="#fff"/>
+<circle cy="-31.0" r="2.6" fill="#55ddc2"/></g>
+<g transform="translate(1710 0)"><title>#95 · SFSK</title>
+<path d="M0 -23.4V-7.2" stroke="#64adff" stroke-opacity=".7" stroke-width="2.6"/>
+<circle cy="-7.2" r="2" fill="#fff"/>
+<circle cy="-23.4" r="2.6" fill="#64adff"/></g>
+<g transform="translate(1728 0)"><title>#96 · TøFSK</title>
+<path d="M0 -28.2V-8.1" stroke="#55ddc2" stroke-opacity=".7" stroke-width="2.6"/>
+<circle cy="-8.1" r="2" fill="#fff"/>
+<circle cy="-28.2" r="2.6" fill="#55ddc2"/></g>
+<g transform="translate(1746 0)"><title>#97 · TøFSK</title>
+<path d="M0 -28.3V-6.6" stroke="#55ddc2" stroke-opacity=".7" stroke-width="2.6"/>
+<circle cy="-6.6" r="2" fill="#fff"/>
+<circle cy="-28.3" r="2.6" fill="#55ddc2"/></g>
+<g transform="translate(1764 0)"><title>#98 · TøFSK</title>
+<path d="M0 -28.4V-6.7" stroke="#55ddc2" stroke-opacity=".7" stroke-width="2.6"/>
+<circle cy="-6.7" r="2" fill="#fff"/>
+<circle cy="-28.4" r="2.6" fill="#55ddc2"/></g>
+<g transform="translate(1782 0)"><title>#99 · TøFSK</title>
+<path d="M0 -27.6V-6.6" stroke="#55ddc2" stroke-opacity=".7" stroke-width="2.6"/>
+<circle cy="-6.6" r="2" fill="#fff"/>
+<circle cy="-27.6" r="2.6" fill="#55ddc2"/></g>
+<g transform="translate(1800 0)"><title>#100 · TøFSK</title>
+<path d="M0 -27.8V-7.8" stroke="#55ddc2" stroke-opacity=".7" stroke-width="2.6"/>
+<circle cy="-7.8" r="2" fill="#fff"/>
+<circle cy="-27.8" r="2.6" fill="#55ddc2"/></g>
+<g transform="translate(1818 0)"><title>#101 · TøFSK</title>
+<path d="M0 -27.9V-8.5" stroke="#55ddc2" stroke-opacity=".7" stroke-width="2.6"/>
+<circle cy="-8.5" r="2" fill="#fff"/>
+<circle cy="-27.9" r="2.6" fill="#55ddc2"/></g>
+<g transform="translate(1836 0)"><title>#102 · TøFSK</title>
+<path d="M0 -28.3V-8.5" stroke="#55ddc2" stroke-opacity=".7" stroke-width="2.6"/>
+<circle cy="-8.5" r="2" fill="#fff"/>
+<circle cy="-28.3" r="2.6" fill="#55ddc2"/></g>
+<g transform="translate(1854 0)"><title>#103 · TøFSK</title>
+<path d="M0 -28.6V-10.3" stroke="#55ddc2" stroke-opacity=".7" stroke-width="2.6"/>
+<circle cy="-10.3" r="2" fill="#fff"/>
+<circle cy="-28.6" r="2.6" fill="#55ddc2"/></g>
+<g transform="translate(1872 0)"><title>#104 · TøFSK</title>
+<path d="M0 -28.0V-7.8" stroke="#55ddc2" stroke-opacity=".7" stroke-width="2.6"/>
+<circle cy="-7.8" r="2" fill="#fff"/>
+<circle cy="-28.0" r="2.6" fill="#55ddc2"/></g>
+<g transform="translate(1890 0)"><title>#105 · TøFSK</title>
+<path d="M0 -27.9V-8.0" stroke="#55ddc2" stroke-opacity=".7" stroke-width="2.6"/>
+<circle cy="-8.0" r="2" fill="#fff"/>
+<circle cy="-27.9" r="2.6" fill="#55ddc2"/></g>
+</g>
+<circle cx="350" cy="363" r="3" fill="#55ddc2"/>
+<text x="357" y="367" class="muted" text-anchor="start">TøFSK</text>
+<circle cx="467" cy="363" r="3" fill="#c3a1ff"/>
+<text x="474" y="367" class="muted" text-anchor="start">GFSK</text>
+<circle cx="584" cy="363" r="3" fill="#64adff"/>
+<text x="591" y="367" class="muted" text-anchor="start">SFSK</text>
+</svg>
