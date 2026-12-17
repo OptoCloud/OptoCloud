@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="94" viewBox="0 0 720 94" font-family="Arial, sans-serif">
+  <title>OptoCloud · Software developer in Stavanger, Norway · View portfolio</title>
+  <rect x=".5" y=".5" width="719" height="93" rx="11" fill="#0c1c33" stroke="#233b58"/>
+  <path d="M11 0H92L57 94H11A11 11 0 0 1 0 83V11A11 11 0 0 1 11 0Z" fill="#c81035"/>
+  <path d="M46 0H72L37 94H11Z" fill="#fff"/>
+  <path d="M52 0H66L31 94H17Z" fill="#00205b"/>
+  <text x="108" y="65" font-size="54" fill="#fff" font-weight="900" font-style="italic" letter-spacing="-2.8">OptoCloud</text>
+  <g text-anchor="end" font-family="Consolas, monospace" font-size="15" letter-spacing="1.1" font-weight="600">
+    <text x="696" y="40" fill="#fff">SOFTWARE DEVELOPER</text>
+    <text x="696" y="65" fill="#c8d7e8">STAVANGER / NO</text>
+  </g>
+</svg>

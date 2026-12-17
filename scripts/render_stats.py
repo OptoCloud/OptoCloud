@@ -231,7 +231,7 @@ def jump_chart(records):
     lines = [
         label(346, 313, f"Last {len(records)} jumps", "muted"),
         label(604, 313, "Exit", "muted", "end"),
-        '<path d="M618 303v10m-4-4 4 4 4-4" fill="none" stroke="#62ddc1" '
+        '<path d="M612 308h12m-4-4 4 4-4 4" fill="none" stroke="#62ddc1" '
         'stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>',
         label(698, 313, "deployment", "muted", "end"),
         f'<g transform="translate({350-18*min(records)} 352)">',
@@ -318,14 +318,14 @@ def render():
         label(82, 353, jumps["License"], "accent"),
         label(197, 333, jumps["Total freefall"], "strong"),
         label(197, 353, "Total freefall", "muted"),
-        '<path d="M313 310V363" stroke="#303b49"/>',
+        '<path d="M313 310V363" stroke="#233b58"/>',
         *jump_chart(records),
     ])
 
 
 def background(x, y, width, height):
     return (f'<rect x="{x+.5}" y="{y+.5}" width="{width-1}" height="{height-1}" '
-            'rx="11" fill="#0d131c" stroke="#303b49"/>')
+            'rx="11" fill="#0c1c33" stroke="#233b58"/>')
 
 
 def write_panel(name, title, bounds, content):

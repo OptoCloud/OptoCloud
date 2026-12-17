@@ -1,6 +1,7 @@
-### Hi! I'm [OptoCloud](https://optocloud.no/portfolio)
+<a href="https://optocloud.no/portfolio"><img src="./assets/header.svg" width="100%" alt="OptoCloud · Software developer in Stavanger, Norway · View portfolio"></a>
 
-I'm a self-taught developer from Norway. I build full-stack applications at [Bouvet](https://bouvet.no/) and tinker with embedded systems and robotics.
+
+I'm self-taught. I build full-stack applications at [Bouvet](https://bouvet.no/) and tinker with embedded systems and robotics.
 
 <p>
   <a href="https://github.com/OptoCloud?tab=repositories" title="Browse my repositories"><img src="./assets/github.svg" width="100%" alt="GitHub activity, top languages and AI disclosure"></a>
@@ -26,4 +27,4 @@ You can reach me on [LinkedIn](https://www.linkedin.com/in/optocloud) or [X](htt
   <img width="332" src="https://skillicons.dev/icons?i=qt,postgres,redis,rider,vscode,postman,unity,blender" alt="Qt, PostgreSQL, Redis, Rider, VS Code, Postman, Unity and Blender">
 </p>
 
-:ukraine: Slava Ukraini!
+<img src="./assets/ukraine.svg" width="100%" alt="Слава Україні! · Slava Ukraini!">

@@ -5,7 +5,7 @@ text{font:14px Arial,sans-serif;fill:#cbd5e1}
 .strong,.number{font-weight:700;fill:#f0f6fc}.number{font-size:28px}
 .muted{fill:#a4b3c7;font-size:13px}.accent{fill:#62ddc1;font-size:13px}
 </style>
-<rect x="0.5" y="295.5" width="719" height="82" rx="11" fill="#0d131c" stroke="#303b49"/>
+<rect x="0.5" y="295.5" width="719" height="82" rx="11" fill="#0c1c33" stroke="#233b58"/>
 <desc>Skydiving by Juan Pablo Bravo, Noun Project, https://thenounproject.com/icon/skydiving-26955/ — adapted with Twin Otter and rig detail.</desc>
 <g transform="translate(17 310) scale(.51)" fill="#62ddc1">
 <g transform="translate(39 22.5) rotate(-20)">
@@ -22,10 +22,10 @@ text{font:14px Arial,sans-serif;fill:#cbd5e1}
 <text x="82" y="353" class="accent" text-anchor="start">B-license</text>
 <text x="197" y="333" class="strong" text-anchor="start">58m 42s</text>
 <text x="197" y="353" class="muted" text-anchor="start">Total freefall</text>
-<path d="M313 310V363" stroke="#303b49"/>
+<path d="M313 310V363" stroke="#233b58"/>
 <text x="346" y="313" class="muted" text-anchor="start">Last 20 jumps</text>
 <text x="604" y="313" class="muted" text-anchor="end">Exit</text>
-<path d="M618 303v10m-4-4 4 4 4-4" fill="none" stroke="#62ddc1" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M612 308h12m-4-4 4 4-4 4" fill="none" stroke="#62ddc1" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="698" y="313" class="muted" text-anchor="end">deployment</text>
 <g transform="translate(-1198 352)">
 <g transform="translate(1548 0)"><title>#86 · TøFSK</title>

@@ -5,9 +5,9 @@ text{font:14px Arial,sans-serif;fill:#cbd5e1}
 .strong,.number{font-weight:700;fill:#f0f6fc}.number{font-size:28px}
 .muted{fill:#a4b3c7;font-size:13px}.accent{fill:#62ddc1;font-size:13px}
 </style>
-<rect x="0.5" y="0.5" width="442" height="208" rx="11" fill="#0d131c" stroke="#303b49"/>
-<rect x="449.5" y="0.5" width="270" height="208" rx="11" fill="#0d131c" stroke="#303b49"/>
-<rect x="0.5" y="215.5" width="719" height="85" rx="11" fill="#0d131c" stroke="#303b49"/>
+<rect x="0.5" y="0.5" width="442" height="208" rx="11" fill="#0c1c33" stroke="#233b58"/>
+<rect x="449.5" y="0.5" width="270" height="208" rx="11" fill="#0c1c33" stroke="#233b58"/>
+<rect x="0.5" y="215.5" width="719" height="85" rx="11" fill="#0c1c33" stroke="#233b58"/>
 <text x="22" y="30" class="strong" text-anchor="start">GitHub · past year</text>
 <text x="422" y="30" class="accent" text-anchor="end">Includes private activity</text>
 <text x="22" y="69" class="number" text-anchor="start">1,938</text>
