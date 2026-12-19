@@ -10,15 +10,15 @@ text{font:14px Arial,sans-serif;fill:#cbd5e1}
 <rect x="0.5" y="213.7" width="719" height="85" rx="11" fill="#0c1c33" stroke="#233b58"/>
 <text x="22" y="30" class="strong" text-anchor="start">GitHub · past year</text>
 <text x="422" y="30" class="accent" text-anchor="end">Includes private activity</text>
-<text x="22" y="69" class="number" text-anchor="start">1,972</text>
+<text x="22" y="69" class="number" text-anchor="start">1,997</text>
 <text x="22" y="90" class="muted" text-anchor="start">Contributions</text>
-<text x="177" y="69" class="number" text-anchor="start">1,933</text>
+<text x="177" y="69" class="number" text-anchor="start">1,958</text>
 <text x="177" y="90" class="muted" text-anchor="start">Commits</text>
 <text x="308" y="69" class="number" text-anchor="start">18</text>
 <text x="308" y="90" class="muted" text-anchor="start">Pull requests</text>
 <path d="M22 168H422" stroke="#344452"/>
-<svg x="22" y="113" width="400" height="54" viewBox="845472 0 208 548" preserveAspectRatio="none">
-<g transform="translate(0 548) scale(1 -1)" fill="#47c5aa">
+<svg x="22" y="113" width="400" height="54" viewBox="845472 0 208 573" preserveAspectRatio="none">
+<g transform="translate(0 573) scale(1 -1)" fill="#47c5aa">
 <rect x="845472" width="6" height="0" rx="1"><title>2026-06-21 · 0</title></rect>
 <rect x="845480" width="6" height="34" rx="1"><title>2026-06-28 · 34</title></rect>
 <rect x="845488" width="6" height="0" rx="1"><title>2026-07-05 · 0</title></rect>
@@ -44,36 +44,36 @@ text{font:14px Arial,sans-serif;fill:#cbd5e1}
 <rect x="845648" width="6" height="95" rx="1"><title>2026-11-22 · 95</title></rect>
 <rect x="845656" width="6" height="29" rx="1"><title>2026-11-29 · 29</title></rect>
 <rect x="845664" width="6" height="95" rx="1"><title>2026-12-06 · 95</title></rect>
-<rect x="845672" width="6" height="548" rx="1"><title>2026-12-13 · 548</title></rect>
+<rect x="845672" width="6" height="573" rx="1"><title>2026-12-13 · 573</title></rect>
 </g></svg>
 <text x="22" y="191" class="muted" text-anchor="start">Contributions · last 26 weeks</text>
-<text x="422" y="191" class="accent" text-anchor="end">Peak 548 / week</text>
+<text x="422" y="191" class="accent" text-anchor="end">Peak 573 / week</text>
 <text x="466" y="30" class="strong" text-anchor="start">Top languages</text>
 <text x="698" y="30" class="muted" text-anchor="end">Lines of code</text>
 <text x="466" y="55" class="" text-anchor="start">C#</text>
 <rect x="552" y="46" width="78" height="7" rx="3" fill="#242e3c"/>
 <rect x="552" y="46" width="78.0" height="7" rx="3" fill="#b698ff"/>
-<text x="697" y="55" class="strong" text-anchor="end">26,919</text>
+<text x="697" y="55" class="strong" text-anchor="end">28,675</text>
 <text x="466" y="76" class="" text-anchor="start">Rust</text>
 <rect x="552" y="67" width="78" height="7" rx="3" fill="#242e3c"/>
-<rect x="552" y="67" width="27.8" height="7" rx="3" fill="#68aaff"/>
+<rect x="552" y="67" width="26.1" height="7" rx="3" fill="#68aaff"/>
 <text x="697" y="76" class="strong" text-anchor="end">9,593</text>
 <text x="466" y="97" class="" text-anchor="start">Svelte</text>
 <rect x="552" y="88" width="78" height="7" rx="3" fill="#242e3c"/>
-<rect x="552" y="88" width="23.8" height="7" rx="3" fill="#4ddac5"/>
+<rect x="552" y="88" width="22.4" height="7" rx="3" fill="#4ddac5"/>
 <text x="697" y="97" class="strong" text-anchor="end">8,226</text>
 <text x="466" y="118" class="" text-anchor="start">C/C++</text>
 <rect x="552" y="109" width="78" height="7" rx="3" fill="#242e3c"/>
-<rect x="552" y="109" width="20.7" height="7" rx="3" fill="#f7ca69"/>
+<rect x="552" y="109" width="19.4" height="7" rx="3" fill="#f7ca69"/>
 <text x="697" y="118" class="strong" text-anchor="end">7,127</text>
 <text x="466" y="139" class="" text-anchor="start">Python</text>
 <rect x="552" y="130" width="78" height="7" rx="3" fill="#242e3c"/>
-<rect x="552" y="130" width="9.5" height="7" rx="3" fill="#ef91bb"/>
-<text x="697" y="139" class="strong" text-anchor="end">3,288</text>
+<rect x="552" y="130" width="9.2" height="7" rx="3" fill="#ef91bb"/>
+<text x="697" y="139" class="strong" text-anchor="end">3,381</text>
 <text x="466" y="160" class="" text-anchor="start">TypeScript</text>
 <rect x="552" y="151" width="78" height="7" rx="3" fill="#242e3c"/>
-<rect x="552" y="151" width="5.5" height="7" rx="3" fill="#8493a6"/>
-<text x="697" y="160" class="strong" text-anchor="end">1,912</text>
+<rect x="552" y="151" width="5.3" height="7" rx="3" fill="#8493a6"/>
+<text x="697" y="160" class="strong" text-anchor="end">1,933</text>
 <text x="466" y="191" class="muted" text-anchor="start">Excludes vibecoded repos</text>
 <g transform="translate(0 4.2)">
 <text x="22" y="233" class="strong" text-anchor="start">AI disclosure · 34 public repos</text>
