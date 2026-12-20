@@ -1,12 +1,11 @@
 source,metric,value
 github,Archived,17
-github,Commits,1958
-github,Contributions,1997
+github,Commits,1961
+github,Contributions,2000
 github,Forks,2
 github,Pull requests,18
 github,Restricted,0
 github,Unarchived,17
-weekly,2025-12-14,0
 weekly,2025-12-21,0
 weekly,2025-12-28,0
 weekly,2026-01-04,0
@@ -58,8 +57,9 @@ weekly,2026-11-15,117
 weekly,2026-11-22,95
 weekly,2026-11-29,29
 weekly,2026-12-06,95
-weekly,2026-12-13,573
-language,C#,28675
+weekly,2026-12-13,574
+weekly,2026-12-20,2
+language,C#,29301
 language,C/C++,7127
 language,CMake,109
 language,CSS,425
