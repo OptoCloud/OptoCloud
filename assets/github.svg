@@ -53,14 +53,14 @@ text{font:14px Arial,sans-serif;fill:#cbd5e1}
 <text x="466" y="55" class="" text-anchor="start">C#</text>
 <rect x="552" y="46" width="78" height="7" rx="3" fill="#242e3c"/>
 <rect x="552" y="46" width="78.0" height="7" rx="3" fill="#b698ff"/>
-<text x="697" y="55" class="strong" text-anchor="end">30,192</text>
+<text x="697" y="55" class="strong" text-anchor="end">30,250</text>
 <text x="466" y="76" class="" text-anchor="start">Rust</text>
 <rect x="552" y="67" width="78" height="7" rx="3" fill="#242e3c"/>
-<rect x="552" y="67" width="24.8" height="7" rx="3" fill="#68aaff"/>
+<rect x="552" y="67" width="24.7" height="7" rx="3" fill="#68aaff"/>
 <text x="697" y="76" class="strong" text-anchor="end">9,593</text>
 <text x="466" y="97" class="" text-anchor="start">Svelte</text>
 <rect x="552" y="88" width="78" height="7" rx="3" fill="#242e3c"/>
-<rect x="552" y="88" width="21.3" height="7" rx="3" fill="#4ddac5"/>
+<rect x="552" y="88" width="21.2" height="7" rx="3" fill="#4ddac5"/>
 <text x="697" y="97" class="strong" text-anchor="end">8,226</text>
 <text x="466" y="118" class="" text-anchor="start">C/C++</text>
 <rect x="552" y="109" width="78" height="7" rx="3" fill="#242e3c"/>
