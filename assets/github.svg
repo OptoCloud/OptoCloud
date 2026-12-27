@@ -10,16 +10,15 @@ text{font:14px Arial,sans-serif;fill:#cbd5e1}
 <rect x="0.5" y="213.7" width="719" height="85" rx="11" fill="#0c1c33" stroke="#233b58"/>
 <text x="22" y="30" class="strong" text-anchor="start">GitHub · past year</text>
 <text x="422" y="30" class="accent" text-anchor="end">Includes private activity</text>
-<text x="22" y="69" class="number" text-anchor="start">2,008</text>
+<text x="22" y="69" class="number" text-anchor="start">2,016</text>
 <text x="22" y="90" class="muted" text-anchor="start">Contributions</text>
-<text x="177" y="69" class="number" text-anchor="start">1,968</text>
+<text x="177" y="69" class="number" text-anchor="start">1,976</text>
 <text x="177" y="90" class="muted" text-anchor="start">Commits</text>
 <text x="308" y="69" class="number" text-anchor="start">18</text>
 <text x="308" y="90" class="muted" text-anchor="start">Pull requests</text>
 <path d="M22 168H422" stroke="#344452"/>
-<svg x="22" y="113" width="400" height="54" viewBox="845480 0 208 574" preserveAspectRatio="none">
+<svg x="22" y="113" width="400" height="54" viewBox="845488 0 208 574" preserveAspectRatio="none">
 <g transform="translate(0 574) scale(1 -1)" fill="#47c5aa">
-<rect x="845480" width="6" height="34" rx="1"><title>2026-06-28 · 34</title></rect>
 <rect x="845488" width="6" height="0" rx="1"><title>2026-07-05 · 0</title></rect>
 <rect x="845496" width="6" height="0" rx="1"><title>2026-07-12 · 0</title></rect>
 <rect x="845504" width="6" height="97" rx="1"><title>2026-07-19 · 97</title></rect>
@@ -44,7 +43,8 @@ text{font:14px Arial,sans-serif;fill:#cbd5e1}
 <rect x="845656" width="6" height="29" rx="1"><title>2026-11-29 · 29</title></rect>
 <rect x="845664" width="6" height="95" rx="1"><title>2026-12-06 · 95</title></rect>
 <rect x="845672" width="6" height="574" rx="1"><title>2026-12-13 · 574</title></rect>
-<rect x="845680" width="6" height="10" rx="1"><title>2026-12-20 · 10</title></rect>
+<rect x="845680" width="6" height="12" rx="1"><title>2026-12-20 · 12</title></rect>
+<rect x="845688" width="6" height="6" rx="1"><title>2026-12-27 · 6</title></rect>
 </g></svg>
 <text x="22" y="191" class="muted" text-anchor="start">Contributions · last 26 weeks</text>
 <text x="422" y="191" class="accent" text-anchor="end">Peak 574 / week</text>
@@ -68,8 +68,8 @@ text{font:14px Arial,sans-serif;fill:#cbd5e1}
 <text x="697" y="118" class="strong" text-anchor="end">7,127</text>
 <text x="466" y="139" class="" text-anchor="start">Python</text>
 <rect x="552" y="130" width="78" height="7" rx="3" fill="#242e3c"/>
-<rect x="552" y="130" width="9.1" height="7" rx="3" fill="#ef91bb"/>
-<text x="697" y="139" class="strong" text-anchor="end">3,530</text>
+<rect x="552" y="130" width="9.3" height="7" rx="3" fill="#ef91bb"/>
+<text x="697" y="139" class="strong" text-anchor="end">3,613</text>
 <text x="466" y="160" class="" text-anchor="start">TypeScript</text>
 <rect x="552" y="151" width="78" height="7" rx="3" fill="#242e3c"/>
 <rect x="552" y="151" width="5.0" height="7" rx="3" fill="#8493a6"/>
