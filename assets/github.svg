@@ -10,9 +10,9 @@ text{font:14px Arial,sans-serif;fill:#cbd5e1}
 <rect x="0.5" y="213.7" width="719" height="85" rx="11" fill="#0c1c33" stroke="#233b58"/>
 <text x="22" y="30" class="strong" text-anchor="start">GitHub · past year</text>
 <text x="422" y="30" class="accent" text-anchor="end">Includes private activity</text>
-<text x="22" y="69" class="number" text-anchor="start">2,021</text>
+<text x="22" y="69" class="number" text-anchor="start">2,041</text>
 <text x="22" y="90" class="muted" text-anchor="start">Contributions</text>
-<text x="177" y="69" class="number" text-anchor="start">1,981</text>
+<text x="177" y="69" class="number" text-anchor="start">2,002</text>
 <text x="177" y="90" class="muted" text-anchor="start">Commits</text>
 <text x="308" y="69" class="number" text-anchor="start">18</text>
 <text x="308" y="90" class="muted" text-anchor="start">Pull requests</text>
@@ -30,7 +30,7 @@ text{font:14px Arial,sans-serif;fill:#cbd5e1}
 <rect x="845552" width="6" height="6" rx="1"><title>2026-08-30 · 6</title></rect>
 <rect x="845560" width="6" height="5" rx="1"><title>2026-09-06 · 5</title></rect>
 <rect x="845568" width="6" height="86" rx="1"><title>2026-09-13 · 86</title></rect>
-<rect x="845576" width="6" height="101" rx="1"><title>2026-09-20 · 101</title></rect>
+<rect x="845576" width="6" height="103" rx="1"><title>2026-09-20 · 103</title></rect>
 <rect x="845584" width="6" height="67" rx="1"><title>2026-09-27 · 67</title></rect>
 <rect x="845592" width="6" height="27" rx="1"><title>2026-10-04 · 27</title></rect>
 <rect x="845600" width="6" height="190" rx="1"><title>2026-10-11 · 190</title></rect>
@@ -44,7 +44,7 @@ text{font:14px Arial,sans-serif;fill:#cbd5e1}
 <rect x="845664" width="6" height="95" rx="1"><title>2026-12-06 · 95</title></rect>
 <rect x="845672" width="6" height="574" rx="1"><title>2026-12-13 · 574</title></rect>
 <rect x="845680" width="6" height="12" rx="1"><title>2026-12-20 · 12</title></rect>
-<rect x="845688" width="6" height="11" rx="1"><title>2026-12-27 · 11</title></rect>
+<rect x="845688" width="6" height="29" rx="1"><title>2026-12-27 · 29</title></rect>
 </g></svg>
 <text x="22" y="191" class="muted" text-anchor="start">Contributions · last 26 weeks</text>
 <text x="422" y="191" class="accent" text-anchor="end">Peak 574 / week</text>
@@ -77,7 +77,7 @@ text{font:14px Arial,sans-serif;fill:#cbd5e1}
 <text x="466" y="191" class="muted" text-anchor="start">Excludes vibecoded repos</text>
 <g transform="translate(0 4.2)">
 <text x="22" y="233" class="strong" text-anchor="start">AI disclosure · 34 public repos</text>
-<text x="698" y="233" class="muted" text-anchor="end">Includes 17 archived · excludes 2 forks</text>
+<text x="698" y="233" class="muted" text-anchor="end">Includes 17 archived · excludes 1 forks</text>
 <rect x="22.0" y="247" width="375.8" height="7" rx="2" fill="#4ddac5"/>
 <circle cx="27.0" cy="273" r="4" fill="#4ddac5"/>
 <text x="37" y="278" class="muted" text-anchor="start">no-ai 19</text>
